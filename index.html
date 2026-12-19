@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Klamly: coming soon</title>
+  <meta name="description" content="Routines without the effort. Put a sticker where a habit happens, tap your phone, and it's done. Coming soon.">
+  <meta name="theme-color" content="#121410">
+
+  <!-- Link previews (Messages, Instagram, X) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://klamly.com/">
+  <meta property="og:title" content="Klamly: coming soon">
+  <meta property="og:description" content="Tap it. Done. Klam it.">
+  <meta property="og:image" content="https://klamly.com/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23121410'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='38' fill='%23C6FF1A'%3EK%3C/text%3E%3C/svg%3E">
+
+  <style>
+    @font-face {
+      font-family: "Archivo Expanded";
+      src: url("fonts/ArchivoExpanded-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Archivo";
+      src: url("fonts/Archivo_400Regular.ttf") format("truetype");
+      font-weight: 400;
+      font-display: swap;
+    }
+
+    :root {
+      --bg: #F4F4EF;
+      --text: #121410;
+      --muted: #5E6259;
+      --line: #E2E2DC;
+      --badge-bg: #121410;
+      --badge-text: #C6FF1A;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0A0B09;
+        --text: #F3F5EF;
+        --muted: #9EA398;
+        --line: #2A2D27;
+        --badge-bg: #C6FF1A;
+        --badge-text: #0B1200;
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; }
+    html, body { height: 100%; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      padding: 24px;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 22px;
+    }
+    .badge {
+      font-family: "Archivo Expanded", "Archivo", sans-serif;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      padding: 7px 14px;
+      border-radius: 999px;
+    }
+    h1 {
+      font-family: "Archivo Expanded", "Archivo", sans-serif;
+      font-weight: 800;
+      font-size: clamp(56px, 14vw, 132px);
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+    .slogan {
+      font-family: "Archivo Expanded", "Archivo", sans-serif;
+      font-size: clamp(18px, 3.6vw, 26px);
+      letter-spacing: -0.01em;
+    }
+    .about {
+      max-width: 30em;
+      font-size: 17px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .contact {
+      margin-top: 6px;
+      font-size: 16px;
+      color: var(--muted);
+    }
+    a {
+      color: var(--text);
+      text-underline-offset: 3px;
+    }
+    a:focus-visible {
+      outline: 3px solid #C6FF1A;
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Coming soon</span>
+    <h1>Klamly</h1>
+    <p class="slogan">Tap it. Done. Klam it.</p>
+    <p class="about">
+      Routines without the effort. Put a sticker where a habit happens, on your pill
+      bottle, gym bag or the dog's leash, and tap your phone. It's logged with the time,
+      so you never wonder "did I already?" again.
+    </p>
+    <p class="contact">Want to try it early? <a href="mailto:hello@klamly.com">hello@klamly.com</a></p>
+  </main>
+  <footer>&copy; 2026 Klamly</footer>
+</body>
+</html>
