@@ -104,6 +104,22 @@
       font-size: 16px;
       color: var(--muted);
     }
+    .social {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    .social a {
+      font-size: 15px;
+      text-decoration: none;
+      padding: 8px 16px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+    }
+    .social a:hover {
+      border-color: var(--text);
+    }
     a {
       color: var(--text);
       text-underline-offset: 3px;
@@ -133,6 +149,10 @@
       so you never wonder "did I already?" again.
     </p>
     <p class="contact">Want to try it early? <a href="mailto:hello@klamly.com">hello@klamly.com</a></p>
+    <!-- Add each account here once it exists (Instagram, TikTok, YouTube: @getklamly). -->
+    <nav class="social" aria-label="Klamly on social media">
+      <a href="https://x.com/getklamly" rel="me noopener" target="_blank">X&nbsp;@getklamly</a>
+    </nav>
   </main>
   <footer>&copy; 2026 Klamly</footer>
 </body>
